@@ -1,0 +1,34 @@
+/* MeshPlanner App Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+.leaflet-container {
+  background: #0a0a0a;
+  font-family: inherit;
+}
+
+.leaflet-control {
+  background: rgba(20, 20, 20, 0.95) !important;
+  border: 1px solid #333 !important;
+  color: #fff !important;
+}
+
+.leaflet-control-zoom-in, .leaflet-control-zoom-out {
+  color: #0fb4d4 !important;
+  background: #1a1a1a !important;
+  border: 1px solid #333 !important;
+}
+
+.leaflet-popup-content {
+  color: #333;
+  font-size: 0.9rem;
+}
