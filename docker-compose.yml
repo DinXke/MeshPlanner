@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - meshplanner_data:/app/data
+    environment:
+      - ANALYZER_API_URL=https://analyzer.on8ar.eu
+      - OPENTOPODATA_URL=https://api.opentopodata.org/v1/srtm30m
+      - VIRTUAL_NODES_FILE=/app/data/virtual_nodes.json
+      - CACHE_TTL_SECONDS=300
+    restart: unless-stopped
+
+volumes:
+  meshplanner_data:
